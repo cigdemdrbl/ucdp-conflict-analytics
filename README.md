@@ -52,6 +52,8 @@ Team project from the Workintech Data Analyst program. We analysed every recorde
 - In a typical actor-year, **states kill more civilians** (median 87 vs 61).
 - So "non-state actors are more dangerous" is not supported by the data. Risk comes from a few extreme actors rather than from an actor type. Reports should show the median next to the total.
 
+Notebook: [`notebooks/civilian_harm_by_actor_type_tests.ipynb`](notebooks/civilian_harm_by_actor_type_tests.ipynb)
+
 ### 4. More events, lower intensity, until one-sided violence jumped in 2025
 
 ![Violence types](dashboard/07_violence_types_trend.png)
@@ -112,6 +114,7 @@ All screenshots are in [`dashboard/`](dashboard/).
 ├── dashboard/   # Data Studio screenshots (10 pages)
 ├── notebooks/
 │   └── ucdp_high_fatality_prediction.ipynb   # high-fatality event model (BigQuery → features → LR / LightGBM / SHAP)
+│   ├── civilian_harm_by_actor_type_tests.ipynb   # state vs non-state actors (Mann-Whitney, bootstrap, sensitivity)
 └── README.md
 ```
 
