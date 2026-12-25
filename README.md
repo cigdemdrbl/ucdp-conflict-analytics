@@ -119,7 +119,7 @@ All screenshots are in [`dashboard/`](dashboard/).
 
 Ata Laçin Tan, Çiğdem Durbal, Hasan Aydos, Furkan Yurtbak
 
-**My focus:** where and when conflict deaths concentrate (dashboard pages 4–5), DBSCAN hotspot detection, and the high-fatality event prediction model (the notebook in this repository).
+**My focus:** which actor types cause more civilian harm (question 3, dashboard page 6), including the comparison of totals and medians for state and non-state actors, and the high-fatality event prediction model (joint work, notebook in this repository). I also sourced the UCDP dataset and proposed the project topic.
 
 ## Data citation
 
